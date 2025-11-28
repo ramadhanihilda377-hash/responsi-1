@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin Karyawan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>Dashboard Karyawan Sederhana</h1>
+    </header>
+
+    <main class="container">
+        <section class="card form-section">
+            <h2>Tambah Karyawan Baru</h2>
+            <form id="form-karyawan">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" required>
+                </div>
+                <div class="form-group">
+                    <label for="jabatan">Jabatan:</label>
+                    <input type="text" id="jabatan" required>
+                </div>
+                <div class="form-group">
+                    <label for="gaji">Gaji Pokok (Rp):</label>
+                    <input type="number" id="gaji" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Simpan Data</button>
+            </form>
+        </section>
+
+        <section class="card table-section">
+            <h2>Data Karyawan</h2>
+            <div class="table-responsive">
+                <table id="tabel-karyawan">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nama</th>
+                            <th>Jabatan</th>
+                            <th>Gaji</th>
+                            <th>Aksi</th> </tr>
+                    </thead>
+                    <tbody id="data-list">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <div id="edit-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>Edit Data Karyawan</h3>
+            <form id="form-edit-karyawan">
+                <input type="hidden" id="edit-id">
+                <div class="form-group">
+                    <label for="edit-nama">Nama Lengkap:</label>
+                    <input type="text" id="edit-nama" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-jabatan">Jabatan:</label>
+                    <input type="text" id="edit-jabatan" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-gaji">Gaji Pokok (Rp):</label>
+                    <input type="number" id="edit-gaji" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Update Data</button>
+            </form>
+        </div>
+    </div>
+    
+    <footer>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
